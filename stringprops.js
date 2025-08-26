@@ -1,0 +1,1 @@
+console.log(String(6).padEnd(3, "e"));
